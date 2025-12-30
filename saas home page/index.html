@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<meta name="description" content="Grow your business with our powerful SaaS platform — analytics, integrations, and security.">
+	<title>SaaSPlatform — Grow your business</title>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="nav nav-light">
+		<div class="container nav-inner">
+			<a class="logo" href="#">SaaSPlatform</a>
+			<nav class="nav-links" id="nav-links">
+				<a href="#features">Features</a>
+				<a href="#pricing">Pricing</a>
+				<a href="#about">About</a>
+				<a href="#contact">Contact</a>
+				<a class="btn btn-ghost" href="#">Login</a>
+				<a class="btn btn-primary" href="#">Get Started</a>
+			</nav>
+			<button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero hero-light">
+			<div class="container hero-grid">
+				<div class="hero-left reveal">
+					<h1>Grow Your Business with Our Powerful <span class="accent">SaaS</span> Solution</h1>
+					<p class="sub">Streamline your workflow and boost productivity with our all-in-one platform.</p>
+					<div class="hero-ctas">
+						<a class="btn btn-primary large" href="#">Get Started</a>
+						<a class="btn btn-outline large" href="#">Watch Demo</a>
+					</div>
+
+					<div class="brand-row" aria-hidden="true">
+						<span class="brand">Stripe</span>
+						<span class="brand">Slack</span>
+						<span class="brand">Notion</span>
+						<span class="brand">Shopify</span>
+					</div>
+				</div>
+
+				<div class="hero-right reveal">
+					<div class="mock illustration float">
+						<!-- simplified dashboard illustration -->
+						<svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dashboard illustration">
+							<defs>
+								<linearGradient id="sg1" x1="0" x2="1"><stop offset="0" stop-color="#60a5fa" /><stop offset="1" stop-color="#3b82f6" /></linearGradient>
+							</defs>
+							<rect x="10" y="20" rx="16" ry="16" width="680" height="360" fill="#ffffff" stroke="#e6eefc" />
+							<rect x="36" y="52" width="220" height="270" rx="8" fill="#f8fafc" />
+							<rect x="280" y="60" width="360" height="120" rx="8" fill="url(#sg1)" opacity="0.12" />
+							<path d="M300 120 Q360 80 420 120 T540 120" stroke="#2563eb" stroke-width="4" fill="none" stroke-linecap="round"/>
+							<circle cx="540" cy="180" r="48" fill="#fff" stroke="#e6eefc"/>
+						</svg>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		</section>
+
+		<div class="wave" aria-hidden="true">
+			<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg"><path fill="#f6fbff" d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,117.3C672,107,768,117,864,133.3C960,149,1056,171,1152,170.7C1248,171,1344,149,1392,138.7L1440,128L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path></svg>
+		</div>
+
+		<section id="features" class="container features-light">
+			<h2 class="section-title center">Everything You Need in One Platform</h2>
+			<p class="sub center">Discover the tools to take your business to the next level.</p>
+			<div class="features-grid">
+				<div class="card feature-card reveal">
+					<div class="icon">🔗</div>
+					<h3>Easy Integration</h3>
+					<p>Seamlessly connect with your favorite tools.</p>
+				</div>
+				<div class="card feature-card reveal">
+					<div class="icon">📊</div>
+					<h3>Analytics & Reports</h3>
+					<p>Gain insights with real-time analytics.</p>
+				</div>
+				<div class="card feature-card reveal">
+					<div class="icon">🛡️</div>
+					<h3>Secure & Reliable</h3>
+					<p>Your data is safe with our top-notch security.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="cta-band">
+			<div class="container cta-inner">
+				<h2>Ready to Get Started?</h2>
+				<p>Start your free trial today and see the difference!</p>
+				<a class="btn btn-cta" href="#">Get Started for Free</a>
+			</div>
+		</section>
+
+	</main>
+
+	<footer class="footer footer-light">
+		<div class="container footer-inner">
+			<div>© <span id="year"></span> SaaSPlatform</div>
+			<div class="footer-links">
+				<a href="#">Privacy</a>
+				<a href="#">Terms</a>
+				<a href="#">Contact</a>
+			</div>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
